@@ -2,7 +2,7 @@
 
 Scoring basis for the standards audit in:
 
-> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda," submitted to *IEEE Communications Surveys & Tutorials*.
+> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda," prepared for *IEEE Communications Surveys & Tutorials*.
 
 For each of the 71 audited specifications, this repository gives the edition scored, the score on each of the five rubric criteria (C1–C5), the rubric condition each score represents, and the basis for each score. All editions and scores refer to the review cutoff of **1 July 2026**.
 
