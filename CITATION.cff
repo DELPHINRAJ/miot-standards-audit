@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below, together with the associated article."
+type: dataset
+title: "MIoT Standards Audit: Scoring Basis and Screening Register"
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/DELPHINRAJ/miot-standards-audit"
+authors:
+  - family-names: "Kesari Mary"
+    given-names: "Delphin Raj"
+    affiliation: "Chung-Ang University"
+  - family-names: "Rahimi Azghadi"
+    given-names: "Mostafa"
+    affiliation: "James Cook University"
+  - family-names: "Joung"
+    given-names: "Jingon"
+    affiliation: "Chung-Ang University"
+preferred-citation:
+  type: article
+  title: "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda"
+  authors:
+    - family-names: "Kesari Mary"
+      given-names: "Delphin Raj"
+    - family-names: "Rahimi Azghadi"
+      given-names: "Mostafa"
+    - family-names: "Joung"
+      given-names: "Jingon"
+  journal: "IEEE Communications Surveys & Tutorials"
+  notes: "Submitted"
