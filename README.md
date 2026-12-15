@@ -12,7 +12,7 @@ The repository contains the disposition of all 208 normalized candidate records 
 
 Please cite the article above and the archived dataset:
 
-> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, *MIoT Standards Audit: Scoring Basis and Screening Register*, version 1.0 [Data set], Zenodo, 2026.
+> > D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, *MIoT Standards Audit: Scoring Basis and Screening Register*, version 1.0 [Data set], Zenodo, 2026. DOI: [10.5281/zenodo.25227329](https://doi.org/10.5281/zenodo.25227329)
 
 Each released version is archived on Zenodo with its own DOI, shown on the Zenodo record of that version. Version 1.0 corresponds to the submitted article and is not changed; corrections are released as later versions.
 
