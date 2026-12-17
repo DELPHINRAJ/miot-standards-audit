@@ -1,10 +1,10 @@
 # MIoT Standards Audit: Scoring Basis and Screening Register
 
-**Version 1.3 (December 2026)** · review cutoff: **1 July 2026** · license: CC BY 4.0
+**Version 1.4 (December 2026)** · review cutoff: **1 July 2026** · license: CC BY 4.0
 
 Data supporting the standards audit in:
 
-> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda," prepared for *IEEE Communications Surveys & Tutorials*.
+> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda," submitted to *IEEE Communications Surveys & Tutorials*.
 
 The repository contains the disposition of all 208 normalized candidate records screened for the audit (71 retained, 137 excluded) and, for each of the 71 retained specifications, the edition scored, the score on each of the five rubric criteria (C1–C5), the rubric condition each score represents, the basis for each score, and, where the primary text is accessible, the clause or section of the specification that supports it. All editions, statuses, and scores refer to the review cutoff of 1 July 2026.
 
@@ -12,9 +12,9 @@ The repository contains the disposition of all 208 normalized candidate records 
 
 Please cite the article above and the archived dataset:
 
-> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, *MIoT Standards Audit: Scoring Basis and Screening Register*, version 1.3 [Data set], Zenodo, 2026. DOI: [10.5281/zenodo.25227328](https://doi.org/10.5281/zenodo.25227328)
+> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, *MIoT Standards Audit: Scoring Basis and Screening Register*, version 1.4 [Data set], Zenodo, 2026. DOI: [10.5281/zenodo.25227328](https://doi.org/10.5281/zenodo.25227328)
 
-The DOI above is the concept DOI, which always resolves to the latest version; each released version also has its own DOI, shown on the Zenodo record of that version. Version 1.3 corresponds to the submitted article and is not changed; corrections are released as later versions.
+The DOI above is the concept DOI, which always resolves to the latest version; each released version also has its own DOI, shown on the Zenodo record of that version. Version 1.4 corresponds to the submitted article and is not changed; corrections are released as later versions.
 
 ## Files
 
