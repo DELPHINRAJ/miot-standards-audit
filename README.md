@@ -4,7 +4,7 @@
 
 Data supporting the standards audit in:
 
-> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda," submitted to *IEEE Communications Surveys & Tutorials*.
+> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda," prepared for *IEEE Communications Surveys & Tutorials*.
 
 The repository contains the disposition of all 208 normalized candidate records screened for the audit (71 retained, 137 excluded) and, for each of the 71 retained specifications, the edition scored, the score on each of the five rubric criteria (C1–C5), the rubric condition each score represents, the basis for each score, and, where the primary text is accessible, the clause or section of the specification that supports it. All editions, statuses, and scores refer to the review cutoff of 1 July 2026.
 
