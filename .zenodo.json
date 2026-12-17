@@ -1,0 +1,14 @@
+{
+  "upload_type": "dataset",
+  "title": "MIoT Standards Audit: Scoring Basis and Screening Register",
+  "version": "1.3",
+  "creators": [
+    {"name": "Kesari Mary, Delphin Raj", "affiliation": "Chung-Ang University"},
+    {"name": "Rahimi Azghadi, Mostafa", "affiliation": "James Cook University"},
+    {"name": "Joung, Jingon", "affiliation": "Chung-Ang University"}
+  ],
+  "description": "Data supporting the standards audit in \"Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda\" (submitted to IEEE Communications Surveys & Tutorials): screening register of 208 candidate records, C1-C5 scores of 71 retained specifications with the scoring basis and evidence, and the cited references. Review cutoff: 1 July 2026.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["Maritime Internet of Things", "standardization", "interoperability", "underwater communication", "standards audit"]
+}
