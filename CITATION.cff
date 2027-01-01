@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it using the metadata below, together with the associated article."
 type: dataset
 title: "MIoT Standards Audit: Scoring Basis and Screening Register"
-version: "1.5"
+version: "1.6"
 doi: 10.5281/zenodo.25227328
 license: CC-BY-4.0
 repository-code: "https://github.com/DELPHINRAJ/miot-standards-audit"
@@ -26,5 +26,3 @@ preferred-citation:
       given-names: "Mostafa"
     - family-names: "Joung"
       given-names: "Jingon"
-  journal: "IEEE Communications Surveys & Tutorials"
-  notes: "Submitted"
