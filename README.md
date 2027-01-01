@@ -1,10 +1,10 @@
 # MIoT Standards Audit: Scoring Basis and Screening Register
 
-**Version 1.5 (December 2026)** · review cutoff: **1 July 2026** · license: CC BY 4.0
+**Version 1.6 (January 2027)** · review cutoff: **1 July 2026** · license: CC BY 4.0
 
 Data supporting the standards audit in:
 
-> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda," prepared for *IEEE Communications Surveys & Tutorials*.
+> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, "Standardization of Maritime Communication Networks: A Survey, Cross-Body Audit, and Interoperability Agenda."
 
 The repository contains the disposition of all 208 normalized candidate records screened for the audit (71 retained, 137 excluded) and, for each of the 71 retained specifications, the edition scored, the score on each of the five rubric criteria (C1–C5), the rubric condition each score represents, the basis for each score, and, where the primary text is accessible, the clause or section of the specification that supports it. All editions, statuses, and scores refer to the review cutoff of 1 July 2026.
 
@@ -12,9 +12,9 @@ The repository contains the disposition of all 208 normalized candidate records 
 
 Please cite the article above and the archived dataset:
 
-> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, *MIoT Standards Audit: Scoring Basis and Screening Register*, version 1.5 [Data set], Zenodo, 2026. DOI: [10.5281/zenodo.25227328](https://doi.org/10.5281/zenodo.25227328)
+> D. R. Kesari Mary, M. Rahimi Azghadi, and J. Joung, *MIoT Standards Audit: Scoring Basis and Screening Register*, version 1.6 [Data set], Zenodo, 2027. DOI: [10.5281/zenodo.25227328](https://doi.org/10.5281/zenodo.25227328)
 
-The DOI above is the concept DOI, which always resolves to the latest version; each released version also has its own DOI, shown on the Zenodo record of that version. Version 1.5 adds the supplementary material of the submitted article (`supplementary_v10.pdf`); the data files are unchanged from version 1.4. Corrections are released as later versions.
+The DOI above is the concept DOI, which always resolves to the latest version; each released version also has its own DOI, shown on the Zenodo record of that version. Version 1.5 added the supplementary material of the article (`supplementary_v10.pdf`). Version 1.6 updates the release information only; the data tables are unchanged from version 1.4. Corrections are released as later versions.
 
 ## Files
 
@@ -25,7 +25,7 @@ The DOI above is the concept DOI, which always resolves to the latest version; e
 | `data/scoring_basis.csv` | One row per score (71 × 5 = 355): score, rubric condition applied, basis for the score, primary source, and the supporting evidence (status, location, source, availability) |
 | `data/references.csv` | Full entry of each reference [n] cited in `primary_source`, as listed in the article (47 references), with a short title and the IDs of the specifications that cite it |
 | `data/miot_standards_audit.xlsx` | The tables above as sheets of one workbook, with the rubric |
-| `supplementary_v10.pdf` | Supplementary material of the submitted article (Supplementary Tables S1–S4 referred to in this README) |
+| `supplementary_v10.pdf` | Supplementary material of the article (Supplementary Tables S1–S4 referred to in this README) |
 | `docs/scoring_rubric.md` | Definitions of every level of C1–C5, the decision rules, and worked examples (Table IV and Supplementary Table S3) |
 
 ## Criteria and codes
